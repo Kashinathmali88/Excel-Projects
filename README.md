@@ -38,18 +38,6 @@ This repository contains my data analysis projects using Microsoft Excel. These 
 
 ![FNP Dashboard](FNP-Excel-Project/Report%20Image.png)
 
-
-## 👨‍💻 About Me
-
-I am an aspiring Data Analyst interested in data analytics and business intelligence. I enjoy exploring data and transforming it into meaningful insights using different analytical tools.
-
-**Currently Learning:** Power BI, SQL, and Python.
-
-## 🔗 Connect With Me
-
-- GitHub: https://github.com/yourusername
-- LinkedIn: Add your LinkedIn profile
-
 ---
 
 ⭐ Thank you for visiting my repository!
