@@ -36,7 +36,7 @@ This repository contains my data analysis projects using Microsoft Excel. These 
 
 ## 📊 FNP Sales Dashboard
 
-![FNP Dashboard](./Report%20Image.png)
+![FNP Dashboard](FNP-Excel-Project/Report%20Image.png)
 
 
 ## 👨‍💻 About Me
