@@ -1,0 +1,26 @@
+﻿Agent_ID,Agent_Name,Team,Hire_Date,Shift,Supervisor
+AG001,Agent_01,Customer Service,2023-09-15,Afternoon,Supervisor_01
+AG002,Agent_02,Technical Support,2025-08-17,Afternoon,Supervisor_06
+AG003,Agent_03,Billing,2022-06-20,Morning,Supervisor_03
+AG004,Agent_04,Retention,2023-04-20,Night,Supervisor_04
+AG005,Agent_05,Retention,2023-08-27,Night,Supervisor_01
+AG006,Agent_06,Retention,2025-01-29,Afternoon,Supervisor_04
+AG007,Agent_07,Customer Service,2023-11-12,Afternoon,Supervisor_05
+AG008,Agent_08,Billing,2022-07-06,Night,Supervisor_05
+AG009,Agent_09,Technical Support,2022-05-16,Afternoon,Supervisor_04
+AG010,Agent_10,Technical Support,2022-10-21,Night,Supervisor_05
+AG011,Agent_11,Technical Support,2022-01-13,Morning,Supervisor_01
+AG012,Agent_12,Billing,2023-06-17,Morning,Supervisor_02
+AG013,Agent_13,Retention,2024-05-17,Night,Supervisor_03
+AG014,Agent_14,Billing,2023-12-14,Morning,Supervisor_03
+AG015,Agent_15,Technical Support,2023-07-05,Night,Supervisor_04
+AG016,Agent_16,Retention,2024-07-02,Night,Supervisor_02
+AG017,Agent_17,Technical Support,2023-12-23,Night,Supervisor_01
+AG018,Agent_18,Billing,2024-01-13,Afternoon,Supervisor_03
+AG019,Agent_19,Customer Service,2024-09-26,Afternoon,Supervisor_04
+AG020,Agent_20,Customer Service,2023-04-08,Afternoon,Supervisor_06
+AG021,Agent_21,Technical Support,2022-09-24,Night,Supervisor_03
+AG022,Agent_22,Billing,2024-11-10,Night,Supervisor_05
+AG023,Agent_23,Customer Service,2023-03-04,Afternoon,Supervisor_04
+AG024,Agent_24,Customer Service,2024-03-03,Afternoon,Supervisor_02
+AG025,Agent_25,Billing,2024-11-09,Afternoon,Supervisor_02
