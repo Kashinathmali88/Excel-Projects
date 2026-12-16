@@ -61,7 +61,7 @@ This repository contains my data analysis projects using Microsoft Excel. These 
 
 ## 📊 Call Centre Analysis Dashboard
 
-![Call Centre Dashboard](Call-Centre-Analysis/Report%20Image.png)
+![Call Centre Dashboard](Call%20Centre%20Excel%20Project/Dashbord.png)
 
 ---
 
