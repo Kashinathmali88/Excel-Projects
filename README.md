@@ -40,4 +40,29 @@ This repository contains my data analysis projects using Microsoft Excel. These 
 
 ---
 
+### 2. Call Centre Analysis
+
+**Description:** Analyzed call centre data to evaluate agent performance, customer satisfaction, call handling efficiency, and call distribution. Created an interactive Excel dashboard to monitor key performance indicators (KPIs), call status, call channels, call reasons, and average handling time (AHT) across different agents.
+
+**Tools Used:** Excel, Power Query, Pivot Tables, DAX.
+
+**Key Insights:**
+- Analyzed total calls handled by the call centre.
+- Calculated Average Handling Time (AHT) to evaluate call handling efficiency.
+- Evaluated the call abandonment rate and transferred call rate.
+- Analyzed customer satisfaction ratings against total calls.
+- Studied call status distribution, including Answered, Abandoned, Missed, and Transferred calls.
+- Compared call channels such as Chat, Email, and Phone.
+- Identified the most common reasons for customer calls.
+- Compared Average Handling Time (AHT) across different agents.
+- Used an interactive Agent ID slicer to filter dashboard results.
+
+**Dashboard Preview:**
+
+## 📊 Call Centre Analysis Dashboard
+
+![Call Centre Dashboard](Call-Centre-Analysis/Report%20Image.png)
+
+---
+
 ⭐ Thank you for visiting my repository!
