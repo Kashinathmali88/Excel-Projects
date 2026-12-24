@@ -81,18 +81,11 @@ This repository contains my data analysis projects using Microsoft Excel. These 
 - Monitored total cashback and suspected fraudulent transactions.
 - Used Gender and City slicers for interactive data analysis.
 
-**Dashboard Highlights:**
-- Total Transactions: 5,02,887
-- Total Transaction Amount: ₹44.25 Cr
-- Total Cashback: ₹34.63 L
-- Success Rate: 91%
-- Suspected Fraud: 17,089
-
 **Dashboard Preview:**
 
 ## 📊 UPI Transactions Dashboard
 
-![UPI Transactions Dashboard](UPI-Transactions-Project/Report%20Image.png)
+![UPI Transactions Dashboard](UPI%20Transacction%20Project/Dashbord%20Image.png)
 
 ---
 
