@@ -65,4 +65,35 @@ This repository contains my data analysis projects using Microsoft Excel. These 
 
 ---
 
+## 2. Project Name: UPI Transactions Analysis
+
+**Description:** Analyzed UPI transaction data to understand transaction performance, customer behavior, payment trends, and potential fraudulent activities. Created an interactive Excel dashboard to monitor transaction volume, total transaction amount, cashback, success rate, and suspected fraud across different UPI applications, states, and time periods.
+
+**Tools Used:** Excel, Power Query, Pivot Tables, DAX.
+
+**Key Insights:**
+- Analyzed total transaction volume and total transaction amount.
+- Evaluated overall transaction success rate and transaction status.
+- Compared transaction amounts across different UPI applications.
+- Analyzed transaction distribution across different states.
+- Identified daily transaction amount trends.
+- Studied transaction patterns by days of the week and hours of the day.
+- Monitored total cashback and suspected fraudulent transactions.
+- Used Gender and City slicers for interactive data analysis.
+
+**Dashboard Highlights:**
+- Total Transactions: 5,02,887
+- Total Transaction Amount: ₹44.25 Cr
+- Total Cashback: ₹34.63 L
+- Success Rate: 91%
+- Suspected Fraud: 17,089
+
+**Dashboard Preview:**
+
+## 📊 UPI Transactions Dashboard
+
+![UPI Transactions Dashboard](UPI-Transactions-Project/Report%20Image.png)
+
+---
+
 ⭐ Thank you for visiting my repository!
